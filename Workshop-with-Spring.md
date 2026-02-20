@@ -8,7 +8,7 @@
 ```
 Try to generate rest api with java and springboot from requirement #file:create-order.md 
 
-create code in folder api
+create code in folder api only production code
 ```
 
 And Agent/Act mode later ...
